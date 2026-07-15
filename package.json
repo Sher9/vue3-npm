@@ -1,0 +1,54 @@
+{
+  "name": "@sher9/vue3-calculate",
+  "version": "0.1.0",
+  "description": "解决金融 / 大数据场景下浮点计算精度丢失问题的 Vue3 + TypeScript 高精度计算库（基于 BigInt，零依赖）",
+  "type": "module",
+  "main": "./dist/vue3-calculate.umd.js",
+  "module": "./dist/vue3-calculate.es.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/vue3-calculate.es.js",
+      "require": "./dist/vue3-calculate.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "release": "npm run build && npm publish"
+  },
+  "keywords": [
+    "vue3",
+    "vite",
+    "calculate",
+    "decimal",
+    "bigint",
+    "precision",
+    "finance",
+    "financial",
+    "money",
+    "高精度",
+    "精度丢失"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": ">=3.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11",
+    "vite-plugin-dts": "^3.9.1",
+    "vitest": "^1.6.0",
+    "vue": "^3.4.27",
+    "vue-tsc": "^2.0.19"
+  }
+}
